@@ -1,0 +1,12 @@
+{
+ "t_simulado_s": 150.000,
+ "t_real_s": 150.000,
+ "cpu_activa_pct_global": 42.888,
+ "bytes_uno_a_esp": 31356,
+ "bytes_esp_a_uno": 26808,
+ "errores_trama": 0,
+ "conexiones_http": 99,
+ "envios_ok": 111,
+ "conexiones_cliente": 13,
+ "cliente_fallos": 0
+}

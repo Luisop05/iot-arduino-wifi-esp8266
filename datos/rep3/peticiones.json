@@ -1,0 +1,2198 @@
+[
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 0.002,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 19.1
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 0.521,
+  "codigo": null,
+  "error": "RemoteDisconnected",
+  "rtt_ms": 0.4
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 1.022,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.3
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 1.523,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.9
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 2.024,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.8
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 2.525,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.9
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 3.026,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.8
+ },
+ {
+  "fase": "arranque",
+  "ruta": "/estado",
+  "t_ini_s": 3.527,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 3768,
+   "cpu": 2.2,
+   "loops": 994,
+   "peticiones": 1
+  },
+  "rtt_ms": 564.0
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/estado",
+  "t_ini_s": 8.002,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 8243,
+   "cpu": 4.3,
+   "loops": 962,
+   "peticiones": 2
+  },
+  "rtt_ms": 564.3
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/ambos/1",
+  "t_ini_s": 8.866,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 9109,
+   "cpu": 36.6,
+   "loops": 836,
+   "peticiones": 3
+  },
+  "rtt_ms": 568.8
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/estado",
+  "t_ini_s": 9.735,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 9976,
+   "cpu": 36.6,
+   "loops": 836,
+   "peticiones": 4
+  },
+  "rtt_ms": 566.0
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/ambos/0",
+  "t_ini_s": 10.601,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 11284,
+   "cpu": 70.7,
+   "loops": 497,
+   "peticiones": 5
+  },
+  "rtt_ms": 1014.8
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/estado",
+  "t_ini_s": 11.916,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 12153,
+   "cpu": 34.6,
+   "loops": 849,
+   "peticiones": 6
+  },
+  "rtt_ms": 567.8
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/v/1",
+  "t_ini_s": 12.784,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "V1",
+   "v": 1,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 13018,
+   "cpu": 34.6,
+   "loops": 849,
+   "peticiones": 7
+  },
+  "rtt_ms": 566.0
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/r/1",
+  "t_ini_s": 13.651,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "R1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 13885,
+   "cpu": 36.3,
+   "loops": 853,
+   "peticiones": 8
+  },
+  "rtt_ms": 566.7
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/v/0",
+  "t_ini_s": 14.519,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "V0",
+   "v": 0,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 14753,
+   "cpu": 45.4,
+   "loops": 741,
+   "peticiones": 9
+  },
+  "rtt_ms": 566.7
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/r/0",
+  "t_ini_s": 15.385,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "R0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 15619,
+   "cpu": 42.9,
+   "loops": 756,
+   "peticiones": 10
+  },
+  "rtt_ms": 566.8
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/ambos/1",
+  "t_ini_s": 16.252,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 16490,
+   "cpu": 34.4,
+   "loops": 845,
+   "peticiones": 11
+  },
+  "rtt_ms": 570.9
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/ambos/0",
+  "t_ini_s": 17.123,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 17361,
+   "cpu": 33.9,
+   "loops": 829,
+   "peticiones": 12
+  },
+  "rtt_ms": 571.9
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/xyz",
+  "t_ini_s": 17.995,
+  "codigo": 404,
+  "json": {
+   "ok": false,
+   "orden": "?",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 18228,
+   "cpu": 37.0,
+   "loops": 847,
+   "peticiones": 13
+  },
+  "rtt_ms": 574.0
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/v/2",
+  "t_ini_s": 18.87,
+  "codigo": 404,
+  "json": {
+   "ok": false,
+   "orden": "V2",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 19104,
+   "cpu": 34.8,
+   "loops": 803,
+   "peticiones": 14
+  },
+  "rtt_ms": 576.7
+ },
+ {
+  "fase": "F1_funcional",
+  "ruta": "/estado",
+  "t_ini_s": 19.747,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 20004,
+   "cpu": 34.8,
+   "loops": 803,
+   "peticiones": 15
+  },
+  "rtt_ms": 589.6
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 25.049,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 25311,
+   "cpu": 4.8,
+   "loops": 961,
+   "peticiones": 16
+  },
+  "rtt_ms": 592.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 25.641,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 25894,
+   "cpu": 4.8,
+   "loops": 961,
+   "peticiones": 17
+  },
+  "rtt_ms": 584.8
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 26.226,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 26479,
+   "cpu": 50.9,
+   "loops": 718,
+   "peticiones": 18
+  },
+  "rtt_ms": 584.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 26.811,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 27062,
+   "cpu": 50.9,
+   "loops": 718,
+   "peticiones": 19
+  },
+  "rtt_ms": 583.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 27.394,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 27648,
+   "cpu": 48.4,
+   "loops": 771,
+   "peticiones": 20
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 27.98,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 28233,
+   "cpu": 59.4,
+   "loops": 641,
+   "peticiones": 21
+  },
+  "rtt_ms": 585.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 28.565,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 28817,
+   "cpu": 59.4,
+   "loops": 641,
+   "peticiones": 22
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 29.149,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 29401,
+   "cpu": 56.0,
+   "loops": 644,
+   "peticiones": 23
+  },
+  "rtt_ms": 583.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 29.733,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 29987,
+   "cpu": 56.0,
+   "loops": 644,
+   "peticiones": 24
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 30.319,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 31238,
+   "cpu": 65.8,
+   "loops": 570,
+   "peticiones": 25
+  },
+  "rtt_ms": 1250.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 31.569,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 31822,
+   "cpu": 65.8,
+   "loops": 570,
+   "peticiones": 26
+  },
+  "rtt_ms": 584.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 32.154,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 32406,
+   "cpu": 56.6,
+   "loops": 644,
+   "peticiones": 27
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 32.738,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 32990,
+   "cpu": 56.6,
+   "loops": 644,
+   "peticiones": 28
+  },
+  "rtt_ms": 583.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 33.321,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 33574,
+   "cpu": 48.2,
+   "loops": 791,
+   "peticiones": 29
+  },
+  "rtt_ms": 585.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 33.907,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 34160,
+   "cpu": 52.4,
+   "loops": 690,
+   "peticiones": 30
+  },
+  "rtt_ms": 585.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 34.492,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 34743,
+   "cpu": 52.4,
+   "loops": 690,
+   "peticiones": 31
+  },
+  "rtt_ms": 583.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 35.075,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 35328,
+   "cpu": 59.7,
+   "loops": 637,
+   "peticiones": 32
+  },
+  "rtt_ms": 584.8
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 35.66,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 35913,
+   "cpu": 59.7,
+   "loops": 637,
+   "peticiones": 33
+  },
+  "rtt_ms": 585.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 36.245,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 36497,
+   "cpu": 52.0,
+   "loops": 730,
+   "peticiones": 34
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 36.829,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 37081,
+   "cpu": 52.0,
+   "loops": 730,
+   "peticiones": 35
+  },
+  "rtt_ms": 586.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 37.415,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 37667,
+   "cpu": 47.8,
+   "loops": 771,
+   "peticiones": 36
+  },
+  "rtt_ms": 583.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 37.999,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 38251,
+   "cpu": 59.5,
+   "loops": 646,
+   "peticiones": 37
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 38.583,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 38835,
+   "cpu": 59.5,
+   "loops": 646,
+   "peticiones": 38
+  },
+  "rtt_ms": 582.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 39.166,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 39419,
+   "cpu": 56.1,
+   "loops": 639,
+   "peticiones": 39
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 39.752,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 40005,
+   "cpu": 56.1,
+   "loops": 639,
+   "peticiones": 40
+  },
+  "rtt_ms": 584.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 40.337,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 41255,
+   "cpu": 66.1,
+   "loops": 569,
+   "peticiones": 41
+  },
+  "rtt_ms": 1251.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 41.588,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 41841,
+   "cpu": 66.1,
+   "loops": 569,
+   "peticiones": 42
+  },
+  "rtt_ms": 585.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 42.173,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 42424,
+   "cpu": 56.2,
+   "loops": 640,
+   "peticiones": 43
+  },
+  "rtt_ms": 582.8
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 42.756,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 43008,
+   "cpu": 56.2,
+   "loops": 640,
+   "peticiones": 44
+  },
+  "rtt_ms": 584.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 43.34,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 43593,
+   "cpu": 48.4,
+   "loops": 792,
+   "peticiones": 45
+  },
+  "rtt_ms": 584.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 43.925,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 44177,
+   "cpu": 52.3,
+   "loops": 695,
+   "peticiones": 46
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 44.509,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 44761,
+   "cpu": 52.3,
+   "loops": 695,
+   "peticiones": 47
+  },
+  "rtt_ms": 583.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 45.093,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 45347,
+   "cpu": 60.0,
+   "loops": 636,
+   "peticiones": 48
+  },
+  "rtt_ms": 585.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 45.679,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 45931,
+   "cpu": 60.0,
+   "loops": 636,
+   "peticiones": 49
+  },
+  "rtt_ms": 584.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 46.263,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 46515,
+   "cpu": 52.2,
+   "loops": 728,
+   "peticiones": 50
+  },
+  "rtt_ms": 582.9
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 46.846,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 47099,
+   "cpu": 52.2,
+   "loops": 728,
+   "peticiones": 51
+  },
+  "rtt_ms": 586.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 47.432,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 47685,
+   "cpu": 47.9,
+   "loops": 772,
+   "peticiones": 52
+  },
+  "rtt_ms": 585.1
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 48.017,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 48268,
+   "cpu": 59.0,
+   "loops": 643,
+   "peticiones": 53
+  },
+  "rtt_ms": 583.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 48.6,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 48854,
+   "cpu": 59.0,
+   "loops": 643,
+   "peticiones": 54
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_estado",
+  "ruta": "/estado",
+  "t_ini_s": 49.186,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 49439,
+   "cpu": 56.2,
+   "loops": 639,
+   "peticiones": 55
+  },
+  "rtt_ms": 585.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 49.771,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 50024,
+   "cpu": 56.2,
+   "loops": 639,
+   "peticiones": 56
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 50.357,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 51278,
+   "cpu": 66.4,
+   "loops": 567,
+   "peticiones": 57
+  },
+  "rtt_ms": 1254.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 51.611,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 51865,
+   "cpu": 66.4,
+   "loops": 567,
+   "peticiones": 58
+  },
+  "rtt_ms": 587.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 52.198,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 52451,
+   "cpu": 56.3,
+   "loops": 671,
+   "peticiones": 59
+  },
+  "rtt_ms": 585.9
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 52.784,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 53038,
+   "cpu": 56.3,
+   "loops": 671,
+   "peticiones": 60
+  },
+  "rtt_ms": 587.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 53.371,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 53625,
+   "cpu": 48.0,
+   "loops": 831,
+   "peticiones": 61
+  },
+  "rtt_ms": 590.4
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 53.962,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 54213,
+   "cpu": 53.5,
+   "loops": 700,
+   "peticiones": 62
+  },
+  "rtt_ms": 584.4
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 54.546,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 54799,
+   "cpu": 53.5,
+   "loops": 700,
+   "peticiones": 63
+  },
+  "rtt_ms": 586.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 55.132,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 55386,
+   "cpu": 59.6,
+   "loops": 667,
+   "peticiones": 64
+  },
+  "rtt_ms": 586.9
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 55.719,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 55973,
+   "cpu": 59.6,
+   "loops": 667,
+   "peticiones": 65
+  },
+  "rtt_ms": 588.1
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 56.307,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 56561,
+   "cpu": 50.9,
+   "loops": 779,
+   "peticiones": 66
+  },
+  "rtt_ms": 586.9
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 56.894,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 57146,
+   "cpu": 48.6,
+   "loops": 806,
+   "peticiones": 67
+  },
+  "rtt_ms": 585.1
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 57.479,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 57733,
+   "cpu": 48.6,
+   "loops": 806,
+   "peticiones": 68
+  },
+  "rtt_ms": 586.9
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 58.066,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 58320,
+   "cpu": 61.4,
+   "loops": 620,
+   "peticiones": 69
+  },
+  "rtt_ms": 588.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 58.654,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 58908,
+   "cpu": 61.4,
+   "loops": 620,
+   "peticiones": 70
+  },
+  "rtt_ms": 587.0
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 59.241,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 59494,
+   "cpu": 54.0,
+   "loops": 731,
+   "peticiones": 71
+  },
+  "rtt_ms": 585.9
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 59.827,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 60081,
+   "cpu": 54.0,
+   "loops": 731,
+   "peticiones": 72
+  },
+  "rtt_ms": 586.1
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 60.413,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 61333,
+   "cpu": 69.3,
+   "loops": 508,
+   "peticiones": 73
+  },
+  "rtt_ms": 1252.8
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/1",
+  "t_ini_s": 61.666,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 61920,
+   "cpu": 69.3,
+   "loops": 508,
+   "peticiones": 74
+  },
+  "rtt_ms": 587.1
+ },
+ {
+  "fase": "F2_ambos",
+  "ruta": "/ambos/0",
+  "t_ini_s": 62.253,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 62507,
+   "cpu": 54.0,
+   "loops": 721,
+   "peticiones": 75
+  },
+  "rtt_ms": 586.9
+ },
+ {
+  "fase": "F3_concurrencia",
+  "ruta": "/v/1",
+  "t_ini_s": 65.046,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "V1",
+   "v": 1,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 65353,
+   "cpu": 10.2,
+   "loops": 965,
+   "peticiones": 76
+  },
+  "rtt_ms": 640.6
+ },
+ {
+  "fase": "F3_concurrencia",
+  "ruta": "/estado",
+  "t_ini_s": 65.047,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 65915,
+   "cpu": 10.2,
+   "loops": 965,
+   "peticiones": 77
+  },
+  "rtt_ms": 1201.5
+ },
+ {
+  "fase": "F3_concurrencia",
+  "ruta": "/r/1",
+  "t_ini_s": 65.046,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "R1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 66475,
+   "cpu": 55.3,
+   "loops": 687,
+   "peticiones": 78
+  },
+  "rtt_ms": 1761.9
+ },
+ {
+  "fase": "F3_concurrencia",
+  "ruta": "/ambos/0",
+  "t_ini_s": 65.047,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A0",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 67038,
+   "cpu": 55.3,
+   "loops": 687,
+   "peticiones": 79
+  },
+  "rtt_ms": 2323.9
+ },
+ {
+  "fase": "F4_previo",
+  "ruta": "/ambos/1",
+  "t_ini_s": 95.047,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "A1",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 95984,
+   "cpu": 17.0,
+   "loops": 907,
+   "peticiones": 80
+  },
+  "rtt_ms": 1273.0
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 96.32,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 96568,
+   "cpu": 58.5,
+   "loops": 623,
+   "peticiones": 81
+  },
+  "rtt_ms": 583.0
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 97.32,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 97554,
+   "cpu": 41.0,
+   "loops": 767,
+   "peticiones": 82
+  },
+  "rtt_ms": 568.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 98.321,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 98555,
+   "cpu": 33.8,
+   "loops": 818,
+   "peticiones": 83
+  },
+  "rtt_ms": 570.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 99.321,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 1,
+   "r": 1,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 99554,
+   "cpu": 33.6,
+   "loops": 813,
+   "peticiones": 84
+  },
+  "rtt_ms": 568.5
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 100.321,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.4
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 101.321,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.1
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 102.321,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.1
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 103.321,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.0
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 104.321,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.7
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 105.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 106.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.4
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 107.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.2
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 108.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.1
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 109.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.0
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 110.322,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 111.322,
+  "codigo": null,
+  "error": "RemoteDisconnected",
+  "rtt_ms": 0.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 112.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 113.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 114.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.4
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 115.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.2
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 116.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 1.1
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 117.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 2.9
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 118.323,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 119.324,
+  "codigo": null,
+  "error": "ConnectionResetError",
+  "rtt_ms": 0.5
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 120.324,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 121059,
+   "cpu": 26.4,
+   "loops": 941,
+   "peticiones": 85
+  },
+  "rtt_ms": 1078.7
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 121.402,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 121643,
+   "cpu": 58.9,
+   "loops": 600,
+   "peticiones": 86
+  },
+  "rtt_ms": 583.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 122.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 122629,
+   "cpu": 37.9,
+   "loops": 798,
+   "peticiones": 87
+  },
+  "rtt_ms": 569.7
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 123.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 123631,
+   "cpu": 34.2,
+   "loops": 811,
+   "peticiones": 88
+  },
+  "rtt_ms": 572.4
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 124.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 124630,
+   "cpu": 33.6,
+   "loops": 814,
+   "peticiones": 89
+  },
+  "rtt_ms": 570.5
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 125.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 125629,
+   "cpu": 34.1,
+   "loops": 814,
+   "peticiones": 90
+  },
+  "rtt_ms": 569.2
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 126.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 126629,
+   "cpu": 33.8,
+   "loops": 810,
+   "peticiones": 91
+  },
+  "rtt_ms": 569.2
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 127.403,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 127629,
+   "cpu": 33.8,
+   "loops": 809,
+   "peticiones": 92
+  },
+  "rtt_ms": 568.9
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 128.404,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 128630,
+   "cpu": 34.2,
+   "loops": 813,
+   "peticiones": 93
+  },
+  "rtt_ms": 574.7
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 129.404,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 129630,
+   "cpu": 33.5,
+   "loops": 813,
+   "peticiones": 94
+  },
+  "rtt_ms": 569.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 130.404,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 131280,
+   "cpu": 50.0,
+   "loops": 711,
+   "peticiones": 95
+  },
+  "rtt_ms": 1225.5
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 131.629,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 131867,
+   "cpu": 39.2,
+   "loops": 790,
+   "peticiones": 96
+  },
+  "rtt_ms": 586.8
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 132.63,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 132851,
+   "cpu": 56.8,
+   "loops": 610,
+   "peticiones": 97
+  },
+  "rtt_ms": 570.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 133.63,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 133851,
+   "cpu": 33.9,
+   "loops": 806,
+   "peticiones": 98
+  },
+  "rtt_ms": 569.6
+ },
+ {
+  "fase": "F4_wifi",
+  "ruta": "/estado",
+  "t_ini_s": 134.63,
+  "codigo": 200,
+  "json": {
+   "ok": true,
+   "orden": "S",
+   "v": 0,
+   "r": 0,
+   "btn": 0,
+   "wifi": 1,
+   "ip": "192.168.1.50",
+   "t_ms": 134853,
+   "cpu": 33.8,
+   "loops": 818,
+   "peticiones": 99
+  },
+  "rtt_ms": 572.5
+ }
+]

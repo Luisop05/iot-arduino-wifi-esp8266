@@ -1,0 +1,21 @@
+$ curl -s http://127.0.0.1:8080/estado
+{"ok":true,"orden":"S","v":0,"r":0,"btn":0,"wifi":1,"ip":"192.168.1.50","t_ms":4729,"cpu":13.1,"loops":1016,"peticiones":1}
+
+$ curl -s http://127.0.0.1:8080/ambos/1
+{"ok":true,"orden":"A1","v":1,"r":1,"btn":0,"wifi":1,"ip":"192.168.1.50","t_ms":6767,"cpu":7.4,"loops":966,"peticiones":2}
+
+$ curl -s http://127.0.0.1:8080/ambos/0
+{"ok":true,"orden":"A0","v":0,"r":0,"btn":0,"wifi":1,"ip":"192.168.1.50","t_ms":8800,"cpu":9.1,"loops":950,"peticiones":3}
+
+
+--- monitor serie del UNO (USB), lineas de las ordenes ---
+4707.423,"[HTTP] enlace 0 GET /estado -> 200"
+6743.296,"[ORDEN] A1 -> V=1 R=1"
+6746.440,"[HTTP] enlace 0 GET /ambos/1 -> 200"
+8777.295,"[ORDEN] A0 -> V=0 R=0"
+8780.440,"[HTTP] enlace 0 GET /ambos/0 -> 200"
+--- pines.csv (t_sim_ms, pin, valor) ---
+6736.141, LED_VERDE, 1
+6736.145, LED_ROJO, 1
+8770.141, LED_VERDE, 0
+8770.145, LED_ROJO, 0

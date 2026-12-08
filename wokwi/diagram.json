@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "author": "Luis Eduardo Ortiz Perea",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 170,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "board-esp-01",
+      "id": "esp",
+      "top": 10,
+      "left": -60,
+      "rotate": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledV",
+      "top": 20,
+      "left": 215,
+      "attrs": {
+        "color": "green",
+        "label": "VERDE D6"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledR",
+      "top": 20,
+      "left": 265,
+      "attrs": {
+        "color": "red",
+        "label": "ROJO D7"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 85,
+      "left": 190,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 85,
+      "left": 240,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 30,
+      "left": 310,
+      "rotate": 90,
+      "attrs": {
+        "color": "blue",
+        "label": "PULSADOR D4"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "nota0",
+      "top": -135,
+      "left": -60,
+      "attrs": {
+        "text": "ESP-01 conectado según la Fig. 3 de la guía del curso."
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "nota1",
+      "top": -113,
+      "left": -60,
+      "attrs": {
+        "text": "Wokwi no ejecuta el ESP8266: no responde"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "nota2",
+      "top": -91,
+      "left": -60,
+      "attrs": {
+        "text": "y el UNO reintenta AT sin bloquearse."
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "nota3",
+      "top": -69,
+      "left": -60,
+      "attrs": {
+        "text": "Monitor serie: A1 / A0 = ambos LED, S = estado."
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "nota4",
+      "top": -47,
+      "left": -60,
+      "attrs": {
+        "text": "Conectividad IP: banco simavr (ver artículo)."
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "uno:2",
+      "green",
+      []
+    ],
+    [
+      "esp:RX",
+      "uno:3",
+      "blue",
+      []
+    ],
+    [
+      "esp:VCC",
+      "uno:3.3V",
+      "red",
+      []
+    ],
+    [
+      "esp:CH_PD",
+      "uno:3.3V",
+      "red",
+      []
+    ],
+    [
+      "esp:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:6",
+      "ledV:A",
+      "green",
+      []
+    ],
+    [
+      "ledV:C",
+      "r1:1",
+      "black",
+      []
+    ],
+    [
+      "r1:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:7",
+      "ledR:A",
+      "orange",
+      []
+    ],
+    [
+      "ledR:C",
+      "r2:1",
+      "black",
+      []
+    ],
+    [
+      "r2:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:4",
+      "btn:1.l",
+      "purple",
+      []
+    ],
+    [
+      "btn:2.l",
+      "uno:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "terminal",
+    "newline": "lf"
+  },
+  "dependencies": {}
+}

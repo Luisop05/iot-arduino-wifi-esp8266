@@ -1,0 +1,4 @@
+Loaded 14464 .text at address 0x0
+Loaded 348 .data
+ESP-01 simulado: http://127.0.0.1:8080/  telemetria -> 127.0.0.1:9000
+fin: 150.0 s simulados en 150.0 s reales

@@ -1,0 +1,6 @@
+{
+  "name": "ESP-01 (ESP8266) - modelo AT",
+  "author": "Luis Eduardo Ortiz Perea",
+  "pins": ["TX", "RX", "VCC", "GND", "CH_PD", "", "U_TX", "U_RX", "M_TX", "M_RX"],
+  "controls": []
+}
